@@ -1,0 +1,112 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+/* THEMES */
+:root{
+    --bg1:#0f172a;
+    --bg2:#1e1b4b;
+    --bg3:#312e81;
+    --text:#fff;
+    --card:rgba(255,255,255,.12);
+}
+
+/* LIGHT */
+body.light-mode{
+    --bg1:#e0f2fe;
+    --bg2:#fff;
+    --bg3:#bfdbfe;
+    --text:#111;
+    --card:rgba(255,255,255,.85);
+}
+
+/* DARK */
+body.dark-mode{
+    --bg1:#0f172a;
+    --bg2:#1e1b4b;
+    --bg3:#312e81;
+    --text:#fff;
+    --card:rgba(255,255,255,.12);
+}
+
+/* SYSTEM */
+body.system-mode{}
+
+/* BODY */
+body{
+    color:var(--text);
+    background:linear-gradient(-45deg,var(--bg1),var(--bg2),var(--bg3));
+    background-size:400% 400%;
+    animation:bgMove 15s ease infinite;
+    transition:.4s;
+}
+
+@keyframes bgMove{
+    0%{background-position:0% 50%;}
+    50%{background-position:100% 50%;}
+    100%{background-position:0% 50%;}
+}
+
+/* SIDEBAR */
+.sidebar{
+    position:fixed;
+    width:250px;
+    height:100vh;
+    padding:30px;
+    background:rgba(255,255,255,.08);
+    backdrop-filter:blur(20px);
+}
+
+.main-content{
+    margin-left:250px;
+    padding:30px;
+}
+
+/* ORBS */
+.orb{
+    position:fixed;
+    filter:blur(120px);
+    z-index:-1;
+}
+
+.orb-left{
+    width:400px;
+    height:400px;
+    background:#ff4fd8;
+    left:-100px;
+}
+
+.orb-right{
+    width:450px;
+    height:450px;
+    background:#00d9ff;
+    right:-120px;
+    bottom:10%;
+}
+
+/* BUTTON */
+.btn-custom{
+    padding:10px 25px;
+    background:#fff;
+    color:#6d28d9;
+    border-radius:25px;
+    text-decoration:none;
+    margin:5px;
+}
+
+/* THEME SWITCHER */
+.theme-switcher{
+    position:fixed;
+    top:20px;
+    right:20px;
+}
+
+.theme-switcher select{
+    padding:10px;
+    border-radius:20px;
+}
